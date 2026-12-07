@@ -1,0 +1,13 @@
+# The unpacked make.fun kit (CLI + harness) lives here for local
+# grade-local runs. It is NOT part of the entry and must never be committed.
+best-soccer-game-20261207-1600-kit/
+# Local build output and scratch.
+out/
+out2/
+.chromium-profile/
+tools/
+sim-test.mjs
+sim-diag.mjs
+sim-trace.mjs
+sim-bisect.mjs
+*.muse-github-snapshot-sync.json
